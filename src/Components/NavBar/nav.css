@@ -1,0 +1,115 @@
+.NavBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(-45deg, #ff8008, #ff5722, #ffb347, #ff9966);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  border-radius: 5px;
+}
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.Logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  height: 80px;
+  margin: 10px;
+}
+.Hoomie {
+  object-fit: cover;
+  width: 100px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  height: 100px;
+  clip-path: circle(50%);
+}
+@media (max-width: 768px) {
+  .Hoomie {
+    max-width: 90%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .Hoomie {
+    max-width: 100%;
+    height: auto;
+  }
+}
+.Logo .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Dancing Script;
+  font-size: 20px;
+  font-weight: 800;
+}
+.searchbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+}
+.search {
+  width: 100%;
+  margin: 5px;
+  padding: 8px;
+  border: 1px solid rgba(225, 47, 20, 0.9);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  border-radius: 5px;
+  background-color: rgba(244, 236, 236, 0.5);
+}
+.search:focus {
+  background: url("background.jpg");
+}
+.Options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 5px;
+  padding: 8px;
+  width: auto;
+}
+.btn {
+  margin: 5px;
+  padding: 8px;
+  font-family: serif;
+  border: 1px solid black;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: orangered;
+}
+.btn:hover {
+  border: 1px solid whitesmoke;
+}
+
+.navTwo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+.btnOne {
+  margin: 5px;
+  padding: 5px;
+  font-size: 15px;
+  background: url("background.jpg");
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  border-radius: 5px;
+}
+.btnOne:hover {
+  transform: scale(1.1);
+}
